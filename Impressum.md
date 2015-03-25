@@ -1,6 +1,6 @@
 Die Projektteilnehmer sind: 
 
-Rusmin Spahic /n
+Rusmin Spahic
 Yasin Cimen 
 Emre Dündar
 Martin Berchtold
