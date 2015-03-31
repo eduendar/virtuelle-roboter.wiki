@@ -13,15 +13,10 @@
 | Aufgabenverteilung | 5               | 3          | 15     | Mittel    |
 | Zeiplaung       | 1                  | 1          | 1      | Niedrig   |        
 
-
-Risiko	Wahrscheinlichkeit	Auswirkung	Gesamt	Priorität
-Rollenverteilung	4	7	28	Hoch
-UDP-Client	6	3	18	Mittel
-Aufgabeverteilung	5	3	15	Mittel
-Zeitplanung	1	1	1	Niedrig
-
 3.Woche
-Risiko	Wahrscheinlichkeit	Auswirkung	Gesamt	Priorität
-UDP-Client	6	5	30	Hoch
-VRPN	4	5	20	Mittel
-Zeitplanung	1	2	2	Niedrig
+
+| Risiko          | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |      
+| --------------- | ------------------ | ---------- | ------ | --------- |         
+| UDP-Client      | 6                  | 5          | 30     | hoch      | 
+| UDP-Client      | 4                  | 5          | 20     | Mittel    |
+| Aufgabenverteilung | 1               | 2          | 2      | Niedrig   |
