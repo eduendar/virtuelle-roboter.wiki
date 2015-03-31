@@ -2,8 +2,10 @@ Richtlinien fur Projektarbeiten
 Sommersemester 2015     
 Prof. Dr. Peter Rosch     
 Prof. Georg Stark    
-Fakultat fur Informatik    
-Zusammenfassung     
+Fakultat fur Informatik   
+ 
+Zusammenfassung   
+
 Dieses Dokument enthalt Hinweise fur die organisatorische Gestaltung von Projektarbeiten,
 deniert Erwartungen an die Ergebnisse und macht somit auch die
 Kriterien fur die Bewertung transparent. Es ist eine wichtige Aufgabe des Projekt-
@@ -11,7 +13,8 @@ Teams, die fur die konkrete Aufgabenstellung passende Vorgehensweise zu nden u
 wahrend des Projekts an die aktuelle Situation anzupassen. In Absprache mit dem
 Betreuer konnen Teams daher von einzelnen Vorgaben abweichen.
 Dieses Richtlinie verwendet Teile des von Prof. Dr.-Ing. T. Scholer erstellten Leitfadens
-fur Projektarbeiten [1].
+fur Projektarbeiten [1].    
+
 Inhaltsverzeichnis
 1 Projektarbeit 2
 2 Aufgaben und Rollen im Projekt 3
