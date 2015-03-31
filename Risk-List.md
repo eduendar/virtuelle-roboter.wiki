@@ -1,7 +1,7 @@
 1.Woche
-|Risiko|Wahrscheinlichkeit|Auswirkung|Gesamt|Priorität|
-|------|------------------|----------|------|---------|
-|Themaverfehlung|2|10|20|hoch|
+| Risiko | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |
+| ------ | ------------------ | ---------- | ------ | --------- |
+| Themaverfehlung | 2 | 10 | 20 | hoch |
 
 
 2.Woche
