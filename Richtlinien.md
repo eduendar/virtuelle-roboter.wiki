@@ -16,21 +16,21 @@ Dieses Richtlinie verwendet Teile des von Prof. Dr.-Ing. T. Scholer erstellten 
 fur Projektarbeiten [1].    
 
 Inhaltsverzeichnis   
-* 1 Projektarbeit                                                                           2   
-* 2 Aufgaben und Rollen im Projekt                                                          3   
-* 2.1 Inhaltliche Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
-.* 2.2 Zusatzliche Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
-* 3 Wochentliche Besprechungen                                                            5   
-* 4 Zu erstellende Artefakte                                                                6   
-* 4.1 Gemeinsam zu erstellende Artefakte . . . . . . . . . . . . . . . . . . . . . . . . .  6   
-* 4.2 Personliche Dokumentation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .8   
-* 5 Quellenangaben                                                                          10   
-* 6 Prasentation der Ergebnisse                                                           10   
-* 7 Danksagung                                                                             10  
-* Literatur                                                                                10   
+* 1 Projektarbeit  
+* 2 Aufgaben und Rollen im Projekt    
+* 2.1 Inhaltliche Arbeit    
+.* 2.2 Zusatzliche Aufgaben   
+* 3 Wochentliche Besprechungen    
+* 4 Zu erstellende Artefakte   
+* 4.1 Gemeinsam zu erstellende Artefakte   
+* 4.2 Personliche Dokumentation8     
+* 5 Quellenangaben   
+* 6 Prasentation der Ergebnisse     
+* 7 Danksagung    
+* Literatur    
  
 
-1 Projektarbeit   
+## 1 Projektarbeit  
 In der Projektarbeit sollen Sie lernen, methodisch korrekt wissenschaftlich vorzugehen
 und sich Inhalte selbstandig zu erarbeiten. Daruber hinaus sollen Sie Ihre Fahigkeit zur
 professionellen Arbeit im Team weiterentwickeln. Dies schlieet insbesondere die Fahigkeit
@@ -39,7 +39,7 @@ mit ein. Durch systematisches Vorgehen soll ein qualitativ hochwertiges Ergebnis
 das der Oentlichkeit wirkungsvoll zu prasentieren ist.
 Fur wissenschaftliche Projekte hat sich folgende Vorgehensweise bewahrt [2].
 
-Analyse der Aufgabenstellung:     
+### Analyse der Aufgabenstellung:       
 Wenn mit der Losung eines Problems begonnen wird, bevor es inhaltlich vollstandig
 verstanden wurde, kommt es unweigerlich zu Problemen. Da die meisten Informatik-
 Projekte interdisziplinaren Charakter haben, gilt es zunachst, die Sprache des Kunden
@@ -52,7 +52,7 @@ den Wunschen des Kunden entfernen. Eine sehr gute Darstellung dieser Problemati
 "
 Softwareentwicklung von Kopf bis Fu\ [3].
 
-Recherche zum Stand der Kunst:    
+### Recherche zum Stand der Kunst:    
 Es ist sehr ungunstig, wenn sich erst in der Endphase eines Projekts herausstellt, dass
 Ergebnisse, in die das Team erhebliche Ressourcen investiert hat, bereits veroentlicht
 sind. Dies gilt sowohl fur theoretische Analysen als auch fur Software-Komponenten.
@@ -66,20 +66,20 @@ erhalten. Interviews mit Experten konnen die Recherche enorm beschleunigen,
 da Sie Hinweise auf wichtige Quellen erhalten konnen. Eine sorgfaltig durchgefuhrte
 Recherche hilft auch bei der Analyse der Aufgabenstellung.
 
-Erarbeitung verschiedener Losungsansatze:    
+### Erarbeitung verschiedener Losungsansatze:    
 Der erste Ansatz zur Losung eines Problems ist selten optimal. Es empehlt sich
 daher, z.B. im Rahmen eines \brainstormings\ moglichst viele Ideen zu sammeln,
 wobei die technische Umsetzbarkeit in dieser Phase noch nicht diskutiert werden
 soll. Erfahrungsgema eignen sich Papier und Bleistift besonders gut, um Ideen zu
 skizzieren.
 
-Vergleich der Ansatze:      
+### Vergleich der Ansatze:      
 Aus den im vorhergegangenen Schritt entstandenen Ansatzen mussen systematisch
 wenige (typischerweise eine oder zwei) vielversprechende Moglichkeiten ausgesucht
 werden. Diese Entscheidungen sind ebenso wie die Entscheidungskriterien zu dokumentieren.
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 3
 
-Umsetzung eines oder mehrerer Ansatze:    
+### Umsetzung eines oder mehrerer Ansatze:    
 Der Ansatz, fur den Sie sich entschieden haben, muss nun umgesetzt werden. Falls die
 Beschrankung auf einen Losungsweg ein zu groes Risiko darstellt, konnen zunachst
 auch mehrere Moglichkeiten verfolgt werden. Eine professionelle Vorgehensweise beinhaltet
@@ -91,18 +91,18 @@ Durchfuhrung von Tests, die Erstellung einer Dokumentation sowie das Einfugen
 von Kommentaren in den Programm-Code. Richtlinien fur die Dokumentation des
 Projekt-Ablaufs nden Sie in Kap. 4.
 
-Ergebnisse:    
+### Ergebnisse:    
 Fur die Darstellung der Ergebnisse eignen sich neben der verbalen Beschreibung
 insbesondere Screenshots, Diagramme sowie Mewerte (Resultate von Tests, Benchmarks
 etc.). Zu den Ergebnissen gehoren auch Angaben zu bekannten Fehlern Ihrer
 Losung und eine Darstellung von Moglichkeiten, Probleme zu umgehen.
 
-Diskussion:    
+### Diskussion:    
 Die Ergebnisse werden in ihrem Kontext diskutiert. Auerdem wird herausgearbeitet,
 inwieweit Ihre Resultate denWunschen des Kunden entsprechen. Falls es Abweichungen
 gibt, sind diese zusammen mit den Ursachen fur die Abweichungen darzustellen.
 
-Erarbeiten von Schlufolgerungen:   
+### Erarbeiten von Schlufolgerungen:   
 Ruckblickend wird dargestellt, welche Aufgaben gelost und welche neuen Erkenntnisse
 gewonnen werden konnten. Wichtig ist auch die Fragen, was der Kunde durch die
 Ergebnisse des Projekts gewinnt. Schlielich werden oen Punkte identiziert und in
