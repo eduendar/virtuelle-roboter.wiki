@@ -284,6 +284,7 @@ in denen Sie eine Entscheidung getroen haben, die Sie als sehr wichtig
 oder kritisch fur Ihr Projekt empfunden haben
  Erfahrungen: Welche Erfahrungen wurden uber den Projektfortschritt hinweg
 gesammelt
+   
 Risk List: Eine Risk List ist ein Mittel zur systematischen Risikominimierung.
 Hierzu werden mogliche Projektrisiken dokumentiert, klassiziert und entsprechend
 Handlungen zur Risikominimierung abgeleitet. Eine beispielhafte Risk List aus dem
@@ -298,21 +299,23 @@ beispielhafte Manahmen zur Risikominimierung fur das Risiko Zeitplanung.
 { Projektplan uberprufen
 { Zeitpuer einbauen
 { Reviews einberufen um Ubersicht zu erhalten
-Datentrager:
-Dem Betreuer wird eine CD oder DVD ausgehandigt, die folgende Dinge enthalt:
-1. Elektronische Versionen der Software-Dokumentation und der Projekt-Dokumentation.
+
+Datentrager:   
+Dem Betreuer wird eine CD oder DVD ausgehandigt, die folgende Dinge enthalt:   
+1. Elektronische Versionen der Software-Dokumentation und der Projekt-Dokumentation.   
 2. Automatisch aus dem Source-Code erzeugte elektronische Dokumentation der
-Software.
+Software.   
 3. Agenden und Protokolle der Besprechungen (aus dem Wiki).
-Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 8
+Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 8    
 4. Den vollstandigen, dokumentierten Source-Code der entwickelten Software. Falls
 eine integrierte Entwicklungsumgebung verwendet wurde, sollte das komplette
-Projekt abgespeichert werden.
+Projekt abgespeichert werden.   
 5. Einen lauahigen Demonstrator der Software inklusive einer Anleitung, wie der
 Demonstrator in Betrieb genommen werden kann. Es kann sinnvoll sein, den
 Demonstrator in eine virtuelle Maschine einzubetten.
-Die Ubersichtlichkeit ist durch eine geeignete Verzeichnisstruktur sicherzustellen.
-4.2 Personliche Dokumentation
+Die Ubersichtlichkeit ist durch eine geeignete Verzeichnisstruktur sicherzustellen.   
+
+4.2 Personliche Dokumentation   
 Dieser Abschnitt wurde fast unverandert von Prof. Dr.-Ing. T. Scholer [1] ubernommen.
 Im letzten Teil der Dokumentation steht Ihre personliche Perspektive im Mittelpunkt. Im
 Projekttagebuch beschreiben Sie Ihren fachlichen Fortschritt und die Inhalte Ihrer Arbeit
@@ -321,7 +324,8 @@ ektieren Sie Ihre eigene Teilnahme/Position am Projekt
 und im Team.
 Anmerkung::
 Ihre personlichen Angaben werden selbstverstandlich vertraulich behandelt.
-Bericht:
+
+Bericht:   
 Der von jeder Teilnehmerin bzw. jedem Teilnehmer zu erstellende Bericht orientiert
 sich in seinem Aufbau an wissenschaftlichen Veroentlichungen und sollte die in
 Kap. 1 dargestellte Vorgehensweise widerspiegeln. Dargestellt wird jeweils ein wissenschaftlicher
@@ -329,7 +333,8 @@ Aspekt der Projektarbeit, mit dem sich die Verfasserin bzw. der Verfasser
 vertieft beschftigt hat. Details der Implementierung sollen nicht hier, sondern in der
 Software-Dokumentation enthalten sein. Ein typischer Umfang dieses Dokuments betr
 agt sechs bis zehn Seiten.
-Projekttagebuch:
+
+Projekttagebuch:   
 Unabhangig von dem von Ihnen im Projekt verwendeten Projektmanagement wird
 von Ihnen ein Projekttagebuch erwartet. Jeder Projektteilnehmer vermerkt darin,
 welchen Anteil er am Projekt gehabt hat und dokumentiert somit seine Arbeitsinhalte.
@@ -339,31 +344,33 @@ an dem das Projekt vorgestellt wird (i. A. Projekttag der Fakultat fur Informa
 Das Projekttagebuch wird von jedem Teilnehmer an Bachelorprojektarbeiten am
 Ende des Projekts und von jedem Teilnehmer an Masterprojektarbeiten am Ende
 jedes Semesters eingereicht.
+
 Ein Beispiel fur ein Projekttagebuch nden Sie in Tabelle 2. Als Referenz fur einen
-Arbeitstag konnen ca. 8 Studierendenstunden hergenommen werden.
-Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 9
-Projekt: Name, Vorname: Matrikel-Nr.:
-Nr. Struktur Aufgaben Beginn Ende Aufwand in Tagen
-1 Projektstart 01.04.2011 01.04.2011 1
-1.1 Kick-O-Meeting 01.04.2011 01.04.2011 1
-2 Analysephase 02.04.2011 . . . . . .
-2.1 Anforderungen erheben
-02.04.2011 02.04.2011 1
-2.2 Use-Cases schreiben
+Arbeitstag konnen ca. 8 Studierendenstunden hergenommen werden.  
+Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 9   
+Projekt: Name, Vorname: Matrikel-Nr.:   
+Nr. Struktur Aufgaben Beginn Ende Aufwand in Tagen   
+1 Projektstart 01.04.2011 01.04.2011 1   
+1.1 Kick-O-Meeting 01.04.2011 01.04.2011 1   
+2 Analysephase 02.04.2011 . . . . . .   
+2.1 Anforderungen erheben  
+02.04.2011 02.04.2011 1   
+2.2 Use-Cases schreiben   
 03.04.2011 . . . . . .
-. . . . . . . . . . . . . . .
-Tabelle 2: Beispiel fur ein Projekttagebuch [8]
-Selbsteinschatzung:
+. . . . . . . . . . . . . . .   
+Tabelle 2: Beispiel fur ein Projekttagebuch [8]   
+
+Selbsteinschatzung:     
 Am Ende der Projektarbeit wird von jedem von Ihnen eine schriftliche, personliche
 Selbsteinschatzung uber das Projekt und Ihre eigene Arbeitsleistung erwartet. Bitte
 machen Sie es Ihrem Betreuer leicht, Ihrer Person auch ein Gesicht zuzuordnen. Ein
 Vorschlag: Fugen Sie Ihrer Selbsteinschatzung oben rechts auf der ersten Seite ein
 kleines Portrait von Ihnen bei, somit hat Ihr Betreuer zu Ihrem Namen auch gleich
-das passende Gesicht vor Augen.
-Basierend auf [9] sollten Sie innerhalb Ihrer Selbsteinschatzung folgende Fragen beantworten:
- Welche Arbeitsergebnisse und -ziele habe ich erreicht?
+das passende Gesicht vor Augen.    
+Basierend auf [9] sollten Sie innerhalb Ihrer Selbsteinschatzung folgende Fragen beantworten:   
+ Welche Arbeitsergebnisse und -ziele habe ich erreicht?   
  Welche personlichen Fahigkeiten haben mir bei der Erreichung der Ergebnisse
-und Ziele geholfen?
+und Ziele geholfen?    
  Wie beurteile ich meine
 { Fachkompetenz: Fahigkeit durch Ausbildung, Wissen, Konnen
 { Methodenkompetenz: Kenntnisse der Arbeitsmethodik, Vorgehensweisen, Prozesse
@@ -374,21 +381,22 @@ usw.
 Kon
 iktfahigkeit
 { Weitere Fahigkeiten: Beispielsweise Beweglichkeit, Durchsetzungsvermogen,
-Kreativitat, Selbstandigkeit, Verantwortung und Initiative
-Weitere Inhalte Ihrer Selbsteinschatzung konnen sein:
+Kreativitat, Selbstandigkeit, Verantwortung und Initiative   
+Weitere Inhalte Ihrer Selbsteinschatzung konnen sein:   
  Erwartungen an das Projekt: Was hat sich erfullt? Was nicht? Hat sich wahrend
-des Projekts etwas an Ihren Erwartungen geandert?
-Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 10
- Wie beurteilen Sie den zeitlichen Aufwand fur das Projekt?
- Was war gut und was konnte man besser machen?
+des Projekts etwas an Ihren Erwartungen geandert?   
+Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 10    
+ Wie beurteilen Sie den zeitlichen Aufwand fur das Projekt?    
+ Was war gut und was konnte man besser machen?    
 Abgabe: Die personliche Dokumentation wird nicht auf der CD/DVD gespeichert, sondern
 dem Betreuer von jedem Projekt-Mitglied per EMail spatestens bis zum Projekttag
-zugeschickt.
-5 Quellenangaben
+zugeschickt.   
+
+5 Quellenangaben   
 Die korrekte Verwendung von Quellen ist fester Bestandteil jeder wissenschaftlichen Arbeit.
 Zur korrekten Verwendung gehort, die Konzepte, Ideen oder Software-Komponenten,
 die aus Buchern, Fachzeitschriften, oder Online-Quellen stammen, eindeutig als solche zu
-kennzeichnen.
+kennzeichnen.    
 Quellen sind im Literatur-Verzeichnis aufzufuhren. Zitate werden im Text z.B. durch fortlaufende
 Nummern gekennzeichnet. Wortliche Zitate sind in Anfuhrungszeichen zu setzen,
 wird ein kompletter Abschnitt ubernommen, so ist dies am Anfang des Abschnitts anzugeben.
@@ -400,37 +408,39 @@ Die Verwendung externen Quellen ohne eindeutige Quellenangabe stellt ein
 Plagiat dar und fuhrt zur Bewertung der Arbeit mit der Note
 "
 mangelhaft\.
-6 Prasentation der Ergebnisse
-Vortrag/Demonstration:
+
+6 Prasentation der Ergebnisse    
+Vortrag/Demonstration:    
 Am Projekttag werden dem Betreuer, dem Kunden sowie anderen interessierten Personen
 die Ergebnisse der Arbeit prasentiert. Die Dauer dieser Prasentation betragt
 ca. 20 Minuten.
-Stand:
+Stand:    
 Das Projekt-Team erstellt ein oder zwei Poster, die einen Uberblick uber die Aufgabenstellung
 und die vom Team gefundenen Losungen darstellen. Je nach Art des
 Projekts werden die Ergebnisse entweder am Stand selbst oder in einem geeigneten
 Labor prasentiert.
-7 Danksagung
+
+7 Danksagung    
 Vielen Dank an die Teilnehmerinnen und Teilnehmer bereits abgeschlossener Projekte fur
 die hilfreichen Ruckmeldungen und den Kollegen an der Hochschule fur wertvolle Gesprache
 zum Thema. Prof. Dr.-Ing. Thorsten Scholer hat mir die Verwendung von Teilen seines
-Leitfadens [1] gestattet; vielen Dank dafur!
-Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 11
-Literatur
+Leitfadens [1] gestattet; vielen Dank dafur!    
+Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 11    
+Literatur   
 [1] T. Scholer: Leitfaden fur Projektarbeiten, Hochschule Augsburg, Fakultat fur Informatik,
-Juni 2013.
+Juni 2013.   
 [2] H. Selke: Aufbau wissenschaftlicher Arbeiten, Universitat Paderborn, 2010, Online-
-Version.
+Version.  
 [3] D. Pilone, R. Miles: Softwareentwicklung von Kopf bis Fu, O'Reilly Verlag, 2008,
-Online (Safari Books)
+Online (Safari Books)   
 [4] B. Gloger: Scrum { Produkte zuverlassig und schnell entwickeln, Hanser Verlag, 2011,
-Online (Hanser eLibrary).
-[5] S. McConnell: Rapid Development, Microsoft Press, 1996, Online (Safari Books).
+Online (Hanser eLibrary).   
+[5] S. McConnell: Rapid Development, Microsoft Press, 1996, Online (Safari Books).   
 [6] S. McConnell: Code Complete { Deutsche Ausgabe, Microsoft Press Deutschland, 2005,
-Online (Safari Books).
+Online (Safari Books).   
 [7] HSA TracSim Team: Projektkonzept TracSim, Hochschule Augsburg, Fakultat fur
-Informatik, Marz 2010.
+Informatik, Marz 2010.   
 [8] B. Schuhmacher, H. Tellioglu: Software Engineering und Projektmanagement
-(SE&PM), Artefaktenbeschreibung, TU Wien, April 2006, Online-Version.
+(SE&PM), Artefaktenbeschreibung, TU Wien, April 2006, Online-Version.   
 [9] Arbeitskreis Ingenieure und Naturwissenschaftler e.V.: Info Nr. 1008, Januar 2004,
-Personalakte, Beurteilungen, Zeugnisse, Januar 2004, Online-Version.
+Personalakte, Beurteilungen, Zeugnisse, Januar 2004, Online-Version.   
