@@ -351,8 +351,11 @@ jedes Semesters eingereicht.
 
 Ein Beispiel fur ein Projekttagebuch nden Sie in Tabelle 2. Als Referenz fur einen
 Arbeitstag konnen ca. 8 Studierendenstunden hergenommen werden.  
-Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 9   
-Projekt: Name, Vorname: Matrikel-Nr.:   
+Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 9 
+  
+|Projekt: | Name, Vorname: | Matrikel-Nr.: |
+| ------- | -------------- | ------------- |
+   
 Nr. Struktur Aufgaben Beginn Ende Aufwand in Tagen   
 1 Projektstart 01.04.2011 01.04.2011 1   
 1.1 Kick-O-Meeting 01.04.2011 01.04.2011 1   
