@@ -1,24 +1,9 @@
 1.Woche   
+
 | Risiko          | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |      
-| --------------- | :------------------:| ---------- | ------ | --------- |         
+| --------------- | ------------------ | ---------- | ------ | --------- |         
 | Themaverfehlung | 2                  | 10         | 20     | hoch      |         
 
-<tabel>
-<tr>
-<th> Risiko </th>
-<th> Warscheinlichkeit </th>
-<th> Auswirkung </th>
-<th> Gesamt </th>
-<th> Priorität </th>
-</tr>
-<tr>
-<td> Themaverfehlung </td>
-<td> 2 </td>
-<td> 10 </td>
-<td> 20 </td>
-<td> hoch </td>
-</tr>
-</table>
 2.Woche
 Risiko	Wahrscheinlichkeit	Auswirkung	Gesamt	Priorität
 Rollenverteilung	4	7	28	Hoch
