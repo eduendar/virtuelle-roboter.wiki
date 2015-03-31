@@ -15,21 +15,22 @@ Betreuer konnen Teams daher von einzelnen Vorgaben abweichen.
 Dieses Richtlinie verwendet Teile des von Prof. Dr.-Ing. T. Scholer erstellten Leitfadens
 fur Projektarbeiten [1].    
 
-Inhaltsverzeichnis
-1 Projektarbeit 2
-2 Aufgaben und Rollen im Projekt 3
-2.1 Inhaltliche Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-2.2 Zusatzliche Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-3 Wochentliche Besprechungen 5
-4 Zu erstellende Artefakte 6
-4.1 Gemeinsam zu erstellende Artefakte . . . . . . . . . . . . . . . . . . . . . . 6
-4.2 Personliche Dokumentation . . . . . . . . . . . . . . . . . . . . . . . . . . 8
-5 Quellenangaben 10
-6 Prasentation der Ergebnisse 10
-7 Danksagung 10
-Literatur 10
-Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 2
-1 Projektarbeit
+Inhaltsverzeichnis   
+1 Projektarbeit 2   
+2 Aufgaben und Rollen im Projekt 3   
+2.1 Inhaltliche Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
+2.2 Zusatzliche Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
+3 Wochentliche Besprechungen 5   
+4 Zu erstellende Artefakte 6   
+4.1 Gemeinsam zu erstellende Artefakte . . . . . . . . . . . . . . . . . . . . . . 6   
+4.2 Personliche Dokumentation . . . . . . . . . . . . . . . . . . . . . . . . . . 8   
+5 Quellenangaben 10   
+6 Prasentation der Ergebnisse 10   
+7 Danksagung 10  
+Literatur 10   
+Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 2   
+
+1 Projektarbeit   
 In der Projektarbeit sollen Sie lernen, methodisch korrekt wissenschaftlich vorzugehen
 und sich Inhalte selbstandig zu erarbeiten. Daruber hinaus sollen Sie Ihre Fahigkeit zur
 professionellen Arbeit im Team weiterentwickeln. Dies schlieet insbesondere die Fahigkeit
