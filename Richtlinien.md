@@ -269,13 +269,13 @@ etc.), Art des Projektmanagements, Meilensteine
  Teamorganisation: Welche Rollen wurden im Rahmen des Vorgehensmodells
 deniert und vergeben, welche Aufgaben wurden von wem erledigt
 1Siehe auch anschlieende ausfuhrliche Beschreibung
-Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 7
+Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 7   
 
-| Risiko | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |
-| ----------- | - | - | -- | ---- |
-| Zeitplanung | 6 | 9 | 54 | hoch |
-| Robustheit  | 4  | 5  | 20  | mittel |
-| Datenverlust | 1 | 8 | 8  | niedrig |
+| Risiko      | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |
+| ----------- | ------------------ | ---------- | ------ | --------- |
+| Zeitplanung | 6                  | 9          | 54     | hoch      |
+| Robustheit  | 4                  | 5          | 20     | mittel    |
+| Datenverlust | 1                 | 8          | 8      | niedrig   |
 
 Tabelle 1: Beispiel fur eine Risk List   
  Werkzeuge, Tooling: Auf welcheWerkzeuge und Tools hat sich das Team geeinigt
