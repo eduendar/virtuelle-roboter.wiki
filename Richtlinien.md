@@ -108,15 +108,16 @@ gewonnen werden konnten. Wichtig ist auch die Fragen, was der Kunde durch die
 Ergebnisse des Projekts gewinnt. Schlielich werden oen Punkte identiziert und in
 einem Ausblick mogliche nachste Schritte sowie Verbesserungsmoglichkeiten z.B. fur
 Nachfolge-Projekte erarbeitet.
-2 Aufgaben und Rollen im Projekt
+
+2 Aufgaben und Rollen im Projekt    
 Die Denition und Verteilung der Aufgaben hat groe Auswirkungen auf den Verlauf und
 die Ergebnisse eines Projekts. Neben der inhaltlichen Arbeit gibt es weitere wichtige Aspekte,
 die ein erfolgreiches Projekt-Team im Auge behalt.
-2.1 Inhaltliche Arbeit
+2.1 Inhaltliche Arbeit    
 Alle Projekt-Mitglieder beteiligen sich in der inhaltichen Arbeit, d.h. an der Konzeption
 und/oder Implementierung von Software. Die individuell erzielten Ergebnisse werden
 entsprechend der Vorgaben in Abschnitt 4.2 dokumentiert.
-2.2 Zusatzliche Aufgaben
+2.2 Zusatzliche Aufgaben   
 Es gibt verschiedene Sichten auf den Status eines laufenden Projekts, die unterschiedliche
 Aspekte beleuchten. Wenn sich die Mitglieder des Teams auf die rein inhaltliche Arbeit
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 4
@@ -131,14 +132,16 @@ Vielmehr verschaen sich
 Kummerer\ einen Uberblick uber das entsprechende Thema
 und weisen andere Projektmitglieder darauf hin, dass es Handlungsbedarf z.B. bei der
 Dokumentation bestimmter Komponenten gibt.
-Projektleitung:
+
+Projektleitung:    
 Bei einer
 "
 traditionellen\ Vorgehensweise organisiert der Projektleiter neben seiner
 Beteiligung an der inhaltlichen Arbeit die Beziehung zum Kunden, behalt den Uberblick
 uber den Status des Projekts und spielt eine wichtige Rolle bei der Verteilung
 der Aufgaben.
-Umgangsformen/Kultur:
+
+Umgangsformen/Kultur:   
 Insbesondere unter Zeitdruck kann es passieren, dass Kon
 ikte nicht mit der gebotenen
 Professionalitat gelost, sondern auf der personliche Ebene ausgetragen werden.
@@ -147,7 +150,8 @@ Daruber hinaus ist darauf zu achten, dass Ruckmeldungen (
 feedback\) sachlich und
 konstruktiv geauert werden und dass auch der Empfanger der Ruckmeldung diese
 nicht personlich nimmt.
-Risikomanagement:
+
+Risikomanagement:    
 Insbesondere in hoch motivierten Projekt-Teams besteht die Gefahr, dass Risiken
 systematisch unterschatzt werden. Es ist daher sinnvoll, wenn ein Team-Mitglied
 nach Risiken ausschau halt und diese z.B. in einer
@@ -155,7 +159,8 @@ nach Risiken ausschau halt und diese z.B. in einer
 top 10 risk list\ [5] dokumentiert.
 Wichtig ist, dass diese Liste aktuell gehalten wird, so dass das Team durch geeignete
 Manahmen Risiken fur den Erfolg des Projekts vermeiden kann.
-Dokumentation:
+
+Dokumentation:    
 Eine systematische Dokumentation der Software erlaubt es den Team-Mitgliedern,
 sich uber den aktuellen Status des Projekts zu informieren und gibt Aufschlu uber
 die Architektur der Software und die gemeinsam denierten Schnittstellen.
@@ -163,7 +168,8 @@ Tests:
 Tests sollten von Anfang an eingesetzt werden, um die Qualitat der Software sicherzustellen.
 Es empehlt sich, die Durchfuhrung der Tests zu automatisieren, um sie
 bei Anderungen ohne unnotigen Aufwand wiederholen zu konnen.
-Gemeinsame Abschluss-Dokumente:
+
+Gemeinsame Abschluss-Dokumente:   
 Es ist sinnvoll, mit der Erstellung der in Kap. 4.1 beschriebenen Dokumente recht
 fruh zu beginnen. Insbesondere ist es sinnvoll, die Erreichung wichtiger Meilensteine
 z.B. durch die Erstellung von Screenshots oder Fotograen zu dokumentieren, die
@@ -171,7 +177,8 @@ dann fur die Abschluss-Prasentation verwendet werden konnen. Daruber hinaus 
 bei der fruhzeitigen Beschaftigung mit diesen Dokumenten Abweichungen von der in
 Kap. 1 beschriebenen Vorgehensweise auf.
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 5
-Abschluss-Prasentation:
+
+Abschluss-Prasentation:    
 Die Ergebnisse des Projekts werden am Projekttag prasentiert. Es ist hilfreich, fruhzeitig
 die Struktur diese Prasentation zu erarbeiten und Material (Fotos, Screenshots
 etc.) zu sammeln. In der Regel ist eine Prasentation von Zwischenergebnissen z.B. im
@@ -179,7 +186,8 @@ Rahmen von Scrum oder am Tag der Firmenkontaktmesse Pyramid erfordelich. Um
 unnotigen Stress zu vermeiden, sollten zu jedem Zeitpunkt ein funktionierender Demonstrator
 sowie aktuelle Skizzen oder Diagramme (Papier/Bleistift reicht vollig aus)
 der Software-Struktur zur Verfugung stehen.
-Interne Kommunikation - Wiki:
+
+Interne Kommunikation - Wiki:    
 Das Projekt-Wiki enthalt Informationen uber den aktuellen Stand des Projekts. Inwieweit
 Sie die gemeinsam zu erstellenden Berichte schrittweise im Wiki vorbereiten,
 ist Ihnen uberlassen. Folgende Dinge sollten in jedem Fall im Wiki zu nden sein:
