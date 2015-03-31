@@ -276,7 +276,7 @@ Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 7
 | Zeitplanung | 6 | 9 | 54 | hoch |
 | Robustheit  | 4  | 5  | 20  | mittel |
 | Datenverlust | 1 | 8 | 8  | niedrig |
-. . . . . . . . . . . . . . .
+
 Tabelle 1: Beispiel fur eine Risk List   
  Werkzeuge, Tooling: Auf welcheWerkzeuge und Tools hat sich das Team geeinigt
 oder welche Werkzeuge wurden vom Kunden vorgegeben
