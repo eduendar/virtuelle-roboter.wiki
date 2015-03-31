@@ -1,10 +1,11 @@
-Virtuelle Roboter – Protokolle
+# Protokolle
 
-1. Woche
+### 1. Woche
 19.3.2015 9:50 – 10.50  im M2.01			
 Erste Projektarbeit Review  mit den Professoren Stark & Dr. Rösch
 An diesem Tag wurde die Tagesordnung abgearbeitet, diese beinhaltet 4 wesentliche Punkte. Die Aufgabenstellung der Projektarbeit: Realisierung eines Virtuell Roboters, der  über Gesten gesteuert werden soll. Außerdem wurden die Organisatorischen Dinge geklärt, die in den Richtlinien des Projekts erfasst sind, im groben Termine der Besprechung und die zu erstellenden Artefakte. Der dritte Punkt umfasste die Verfügbare Soft- und Hardware. Es wurde uns veranschaulicht an Beispielen welche technischen Mittel das Labor uns bietet, wie diese einzusetzen sind in Kombination mit dem Tracking System,  der Kinect und der dazugehörigen Software. Zum Ende hin wurden noch offene Fragen geklärt.
-2. Woche
+
+### 2. Woche
 
 23.3.2015 13:10 – 13:30  in der Mensa			
 Interne Besprechungsrunde
@@ -18,7 +19,7 @@ Das Treffen im Labor M 2.01 diente dazu die zur Verfügung gestellte Software in
 Zweite Projektarbeit Review  mit den Professoren Stark & Dr. Rösch
 Der Projektstand wurde bis dahin dargelegt. Der Termin zur Review wurde geändert auf den Donnerstag ab 9:30. Es wurde eine Diskussion geführt über die „Ocolus Rift“, um diese als neue Technologie ggf.  einzusetzen und mit dem zur Verfügung gestellten Budget zu bestellen. Anschließend wurde uns gezeigt wie man einen VRPN Client einrichten kann, der Zugriff auf die Marker-Position ermöglicht. Zum Ende hin wurden noch die Software Sunrise-Workbench und SunSim auf dem Rechner installiert. Nach der Review blieb das Team noch zusammen um mit den beiden neu installierten Software Produkten sich einzuarbeiten und Entwarf noch einen grobüberblick über das Gesamte Projekt mit den Komponenten. 
 
-3. Woche
+### 3. Woche
 
 30.3.2015 13:10 – 16:30  im M2.01			
 Zweiter Labortermin
