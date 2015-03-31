@@ -109,15 +109,15 @@ Ergebnisse des Projekts gewinnt. Schlielich werden oen Punkte identiziert und
 einem Ausblick mogliche nachste Schritte sowie Verbesserungsmoglichkeiten z.B. fur
 Nachfolge-Projekte erarbeitet.
 
-2 Aufgaben und Rollen im Projekt    
+## 2 Aufgaben und Rollen im Projekt    
 Die Denition und Verteilung der Aufgaben hat groe Auswirkungen auf den Verlauf und
 die Ergebnisse eines Projekts. Neben der inhaltlichen Arbeit gibt es weitere wichtige Aspekte,
 die ein erfolgreiches Projekt-Team im Auge behalt.
-2.1 Inhaltliche Arbeit    
+### 2.1 Inhaltliche Arbeit    
 Alle Projekt-Mitglieder beteiligen sich in der inhaltichen Arbeit, d.h. an der Konzeption
 und/oder Implementierung von Software. Die individuell erzielten Ergebnisse werden
 entsprechend der Vorgaben in Abschnitt 4.2 dokumentiert.
-2.2 Zusatzliche Aufgaben   
+### 2.2 Zusatzliche Aufgaben   
 Es gibt verschiedene Sichten auf den Status eines laufenden Projekts, die unterschiedliche
 Aspekte beleuchten. Wenn sich die Mitglieder des Teams auf die rein inhaltliche Arbeit
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 4
@@ -133,7 +133,7 @@ Kummerer\ einen Uberblick uber das entsprechende Thema
 und weisen andere Projektmitglieder darauf hin, dass es Handlungsbedarf z.B. bei der
 Dokumentation bestimmter Komponenten gibt.
 
-Projektleitung:    
+### Projektleitung:    
 Bei einer
 "
 traditionellen\ Vorgehensweise organisiert der Projektleiter neben seiner
@@ -141,7 +141,7 @@ Beteiligung an der inhaltlichen Arbeit die Beziehung zum Kunden, behalt den Ub
 uber den Status des Projekts und spielt eine wichtige Rolle bei der Verteilung
 der Aufgaben.
 
-Umgangsformen/Kultur:   
+### Umgangsformen/Kultur:   
 Insbesondere unter Zeitdruck kann es passieren, dass Kon
 ikte nicht mit der gebotenen
 Professionalitat gelost, sondern auf der personliche Ebene ausgetragen werden.
@@ -151,7 +151,7 @@ feedback\) sachlich und
 konstruktiv geauert werden und dass auch der Empfanger der Ruckmeldung diese
 nicht personlich nimmt.
 
-Risikomanagement:    
+### Risikomanagement:    
 Insbesondere in hoch motivierten Projekt-Teams besteht die Gefahr, dass Risiken
 systematisch unterschatzt werden. Es ist daher sinnvoll, wenn ein Team-Mitglied
 nach Risiken ausschau halt und diese z.B. in einer
@@ -160,7 +160,7 @@ top 10 risk list\ [5] dokumentiert.
 Wichtig ist, dass diese Liste aktuell gehalten wird, so dass das Team durch geeignete
 Manahmen Risiken fur den Erfolg des Projekts vermeiden kann.
 
-Dokumentation:    
+### Dokumentation:    
 Eine systematische Dokumentation der Software erlaubt es den Team-Mitgliedern,
 sich uber den aktuellen Status des Projekts zu informieren und gibt Aufschlu uber
 die Architektur der Software und die gemeinsam denierten Schnittstellen.
@@ -169,7 +169,7 @@ Tests sollten von Anfang an eingesetzt werden, um die Qualitat der Software sic
 Es empehlt sich, die Durchfuhrung der Tests zu automatisieren, um sie
 bei Anderungen ohne unnotigen Aufwand wiederholen zu konnen.
 
-Gemeinsame Abschluss-Dokumente:   
+### Gemeinsame Abschluss-Dokumente:   
 Es ist sinnvoll, mit der Erstellung der in Kap. 4.1 beschriebenen Dokumente recht
 fruh zu beginnen. Insbesondere ist es sinnvoll, die Erreichung wichtiger Meilensteine
 z.B. durch die Erstellung von Screenshots oder Fotograen zu dokumentieren, die
@@ -178,7 +178,7 @@ bei der fruhzeitigen Beschaftigung mit diesen Dokumenten Abweichungen von der 
 Kap. 1 beschriebenen Vorgehensweise auf.
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 5
 
-Abschluss-Prasentation:    
+### Abschluss-Prasentation:    
 Die Ergebnisse des Projekts werden am Projekttag prasentiert. Es ist hilfreich, fruhzeitig
 die Struktur diese Prasentation zu erarbeiten und Material (Fotos, Screenshots
 etc.) zu sammeln. In der Regel ist eine Prasentation von Zwischenergebnissen z.B. im
@@ -187,7 +187,7 @@ unnotigen Stress zu vermeiden, sollten zu jedem Zeitpunkt ein funktionierender 
 sowie aktuelle Skizzen oder Diagramme (Papier/Bleistift reicht vollig aus)
 der Software-Struktur zur Verfugung stehen.
 
-Interne Kommunikation - Wiki:    
+### Interne Kommunikation - Wiki:    
 Das Projekt-Wiki enthalt Informationen uber den aktuellen Stand des Projekts. Inwieweit
 Sie die gemeinsam zu erstellenden Berichte schrittweise im Wiki vorbereiten,
 ist Ihnen uberlassen. Folgende Dinge sollten in jedem Fall im Wiki zu nden sein:
@@ -207,21 +207,21 @@ owner\ und
 scrum master\ mussen entsprechend der individuellen Randbedingungen
 besetzt werden.
 
-3 Wochentliche Besprechungen   
+## 3 Wochentliche Besprechungen   
 
-Ziele:    
+### Ziele:    
  Berichte uber den individuellen Fortschritt.
  Klarung oener Fragen.
  Identikation von Problemen.
 
-Agenda:   
+### Agenda:   
 Die Agenda steht spatestens zwei Werktage vor der Besprechung im Wiki.
 
-Protokoll:    
+### Protokoll:    
 Das Protokoll steht spatestens zwei Werktage nach der Besprechung im Wiki und
 dokumentiert insbesondere Entscheidungen des Teams und oene Punkte.
 
-Moderation:    
+### Moderation:    
 Die Moderatorin oder der Moderator kummert sich um die Einhaltung allgemeiner
 und Projektspezischer Regeln bezuglich der
 "
@@ -242,17 +242,18 @@ beantwortet in einem kurzen Bericht folgende Fragen [1]:
  Was habe ich fur die nachste Woche vor?  
  Wo lagen/liegen die Hindernisse?   
 
-4 Zu erstellende Artefakte   
-4.1 Gemeinsam zu erstellende Artefakte   
+## 4 Zu erstellende Artefakte   
 
-Software-Dokumentation:   
+### 4.1 Gemeinsam zu erstellende Artefakte   
+
+### Software-Dokumentation:   
 Dieses Dokument stellt einerseits den Aufbau und die Funktionsweise der entwickelten
 Software dar und beschreibt andererseits die System-Voraussetzungen, die Installation
 und Bedienung der Software. Zusatzlich ist eine automatisch aus den kommentierten
 Programm-Quellen (z.B. mit doxygen oder epydoc) generierte Dokumentation
 in elektronischer Form enthalten.
 
-Projekt-Dokumentation:     
+### Projekt-Dokumentation:     
 Dieser Abschnitt wurde fast unverandert von Prof. Dr.-Ing. T. Scholer [1] ubernommen.
 Ziel der projektarbeitspezischen Dokumentation ist es, einen kurzen und knappen
 Einblick in den Projektablauf aus Sicht des Teams zu geben und den Projektfortschritt
@@ -287,7 +288,8 @@ oder kritisch fur Ihr Projekt empfunden haben
  Erfahrungen: Welche Erfahrungen wurden uber den Projektfortschritt hinweg
 gesammelt
    
-Risk List: Eine Risk List ist ein Mittel zur systematischen Risikominimierung.
+### Risk List:   
+Eine Risk List ist ein Mittel zur systematischen Risikominimierung.
 Hierzu werden mogliche Projektrisiken dokumentiert, klassiziert und entsprechend
 Handlungen zur Risikominimierung abgeleitet. Eine beispielhafte Risk List aus dem
 Hochschulprojekt TracSim (siehe auch [7]) zeigt Tabelle 1. Die weiteren Erklarungen
@@ -302,7 +304,7 @@ beispielhafte Manahmen zur Risikominimierung fur das Risiko Zeitplanung.
 { Zeitpuer einbauen
 { Reviews einberufen um Ubersicht zu erhalten
 
-Datentrager:   
+### Datentrager:   
 Dem Betreuer wird eine CD oder DVD ausgehandigt, die folgende Dinge enthalt:   
 1. Elektronische Versionen der Software-Dokumentation und der Projekt-Dokumentation.   
 2. Automatisch aus dem Source-Code erzeugte elektronische Dokumentation der
@@ -317,7 +319,7 @@ Demonstrator in Betrieb genommen werden kann. Es kann sinnvoll sein, den
 Demonstrator in eine virtuelle Maschine einzubetten.
 Die Ubersichtlichkeit ist durch eine geeignete Verzeichnisstruktur sicherzustellen.   
 
-4.2 Personliche Dokumentation   
+### 4.2 Personliche Dokumentation   
 Dieser Abschnitt wurde fast unverandert von Prof. Dr.-Ing. T. Scholer [1] ubernommen.
 Im letzten Teil der Dokumentation steht Ihre personliche Perspektive im Mittelpunkt. Im
 Projekttagebuch beschreiben Sie Ihren fachlichen Fortschritt und die Inhalte Ihrer Arbeit
@@ -327,7 +329,7 @@ und im Team.
 Anmerkung::
 Ihre personlichen Angaben werden selbstverstandlich vertraulich behandelt.
 
-Bericht:   
+### Bericht:   
 Der von jeder Teilnehmerin bzw. jedem Teilnehmer zu erstellende Bericht orientiert
 sich in seinem Aufbau an wissenschaftlichen Veroentlichungen und sollte die in
 Kap. 1 dargestellte Vorgehensweise widerspiegeln. Dargestellt wird jeweils ein wissenschaftlicher
@@ -336,7 +338,7 @@ vertieft beschftigt hat. Details der Implementierung sollen nicht hier, sondern 
 Software-Dokumentation enthalten sein. Ein typischer Umfang dieses Dokuments betr
 agt sechs bis zehn Seiten.
 
-Projekttagebuch:   
+### Projekttagebuch:   
 Unabhangig von dem von Ihnen im Projekt verwendeten Projektmanagement wird
 von Ihnen ein Projekttagebuch erwartet. Jeder Projektteilnehmer vermerkt darin,
 welchen Anteil er am Projekt gehabt hat und dokumentiert somit seine Arbeitsinhalte.
@@ -362,7 +364,7 @@ Nr. Struktur Aufgaben Beginn Ende Aufwand in Tagen
 . . . . . . . . . . . . . . .   
 Tabelle 2: Beispiel fur ein Projekttagebuch [8]   
 
-Selbsteinschatzung:     
+### Selbsteinschatzung:     
 Am Ende der Projektarbeit wird von jedem von Ihnen eine schriftliche, personliche
 Selbsteinschatzung uber das Projekt und Ihre eigene Arbeitsleistung erwartet. Bitte
 machen Sie es Ihrem Betreuer leicht, Ihrer Person auch ein Gesicht zuzuordnen. Ein
@@ -394,7 +396,7 @@ Abgabe: Die personliche Dokumentation wird nicht auf der CD/DVD gespeichert, so
 dem Betreuer von jedem Projekt-Mitglied per EMail spatestens bis zum Projekttag
 zugeschickt.   
 
-5 Quellenangaben   
+## 5 Quellenangaben   
 Die korrekte Verwendung von Quellen ist fester Bestandteil jeder wissenschaftlichen Arbeit.
 Zur korrekten Verwendung gehort, die Konzepte, Ideen oder Software-Komponenten,
 die aus Buchern, Fachzeitschriften, oder Online-Quellen stammen, eindeutig als solche zu
@@ -411,8 +413,8 @@ Plagiat dar und fuhrt zur Bewertung der Arbeit mit der Note
 "
 mangelhaft\.
 
-6 Prasentation der Ergebnisse    
-Vortrag/Demonstration:    
+## 6 Prasentation der Ergebnisse    
+### Vortrag/Demonstration:    
 Am Projekttag werden dem Betreuer, dem Kunden sowie anderen interessierten Personen
 die Ergebnisse der Arbeit prasentiert. Die Dauer dieser Prasentation betragt
 ca. 20 Minuten.
@@ -422,11 +424,12 @@ und die vom Team gefundenen Losungen darstellen. Je nach Art des
 Projekts werden die Ergebnisse entweder am Stand selbst oder in einem geeigneten
 Labor prasentiert.
 
-7 Danksagung    
+## 7 Danksagung    
 Vielen Dank an die Teilnehmerinnen und Teilnehmer bereits abgeschlossener Projekte fur
 die hilfreichen Ruckmeldungen und den Kollegen an der Hochschule fur wertvolle Gesprache
 zum Thema. Prof. Dr.-Ing. Thorsten Scholer hat mir die Verwendung von Teilen seines
-Leitfadens [1] gestattet; vielen Dank dafur!    
+Leitfadens [1] gestattet; vielen Dank dafur!   
+  
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 11    
 Literatur   
 [1] T. Scholer: Leitfaden fur Projektarbeiten, Hochschule Augsburg, Fakultat fur Informatik,
