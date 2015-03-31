@@ -1,4 +1,4 @@
-**### 1.Woche**   
+### **1.Woche ** 
 
 | Risiko          | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |      
 | --------------- | ------------------ | ---------- | ------ | --------- |         
@@ -13,7 +13,7 @@
 | Aufgabenverteilung | 5               | 3          | 15     | Mittel    |
 | Zeiplaung       | 1                  | 1          | 1      | Niedrig   |        
 
-**### 3.Woche**
+### **3.Woche**
 
 | Risiko          | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |      
 | --------------- | ------------------ | ---------- | ------ | --------- |         
