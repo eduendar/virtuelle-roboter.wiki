@@ -1,8 +1,8 @@
-Im Projekt Virtuelle Roboter geht es darum, mit Hilfe von Gesten einen virtuell erzeugten Roboter der KUKA AG in der SunSim Sumulation zu steuern.
+_Im Projekt Virtuelle Roboter geht es darum, mit Hilfe von Gesten einen virtuell erzeugten Roboter der KUKA AG in der SunSim Simulation zu steuern._
 
-Unsere Aufgabe besteht nun darin die Koordinaten des Tracking Systems auszuwerten und Gesten zu definieren, nach denen der Roboter bestimmte Bewegungen ausführt.
+_Unsere Aufgabe besteht nun darin die Koordinaten des Tracking Systems auszuwerten und Gesten zu definieren, nach denen der Roboter bestimmte Bewegungen ausführt._
 
-Die Projektteilnehmer sind: 
+**Die Projektteilnehmer sind:** 
 
 * Rusmin Spahic   
 * Yasin Cimen    
