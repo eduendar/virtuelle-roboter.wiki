@@ -31,3 +31,9 @@ Risiko	Wahrscheinlichkeit	Auswirkung	Gesamt	Priorität
 UDP-Client	6	5	30	Hoch
 VRPN	4	5	20	Mittel
 Zeitplanung	1	2	2	Niedrig
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
