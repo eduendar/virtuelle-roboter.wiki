@@ -4,9 +4,9 @@ Unsere Aufgabe besteht nun darin die Koordinaten des Tracking Systems auszuwerte
 
 Die Projektteilnehmer sind: 
 
-Rusmin Spahic
-Yasin Cimen 
-Emre Dündar
-Martin Berchtold
-Patrick Martel
-David Anzenhover
+Rusmin Spahic   
+Yasin Cimen    
+Emre Dündar    
+Martin Berchtold   
+Patrick Martel   
+David Anzenhover    
