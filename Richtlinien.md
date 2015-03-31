@@ -238,9 +238,9 @@ Falls Sie Scrum verwenden, wird ein Teil der Besprechung fur das
 weekly scrum\ verwendet,
 wobei sich eine Sprintdauer von zwei Wochen bewahrt hat. Jeder Projektteilnehmer
 beantwortet in einem kurzen Bericht folgende Fragen [1]:
- Was habe ich in der letzten Woche erreicht?
- Was habe ich fur die nachste Woche vor?
- Wo lagen/liegen die Hindernisse?
+ Was habe ich in der letzten Woche erreicht?   
+ Was habe ich fur die nachste Woche vor?  
+ Wo lagen/liegen die Hindernisse?   
 
 4 Zu erstellende Artefakte   
 4.1 Gemeinsam zu erstellende Artefakte   
@@ -271,11 +271,11 @@ deniert und vergeben, welche Aufgaben wurden von wem erledigt
 1Siehe auch anschlieende ausfuhrliche Beschreibung
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 7
 Risiko Wahrscheinlichkeita Auswirkungb Gesamtc Prioritatd
-Zeitplanung 6 9 54 hoch
-Robustheit 4 5 20 mittel
-Datenverlust 1 8 8 niedrig
+Zeitplanung | 6 | 9 | 54 | hoch
+Robustheit  |4  |5  |20  |mittel
+Datenverlust | 1 | 8 | 8  |niedrig
 . . . . . . . . . . . . . . .
-Tabelle 1: Beispiel fur eine Risk List
+Tabelle 1: Beispiel fur eine Risk List   
  Werkzeuge, Tooling: Auf welcheWerkzeuge und Tools hat sich das Team geeinigt
 oder welche Werkzeuge wurden vom Kunden vorgegeben
  Projektentwicklung: Wie hat sich das Projektergebnis uber die Zeit entwickelt
