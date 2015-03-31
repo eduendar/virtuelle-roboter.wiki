@@ -1,9 +1,9 @@
-Richtlinien fur Projektarbeiten
-Sommersemester 2015
-Prof. Dr. Peter Rosch
-Prof. Georg Stark
-Fakultat fur Informatik
-Zusammenfassung
+Richtlinien fur Projektarbeiten      
+Sommersemester 2015     
+Prof. Dr. Peter Rosch     
+Prof. Georg Stark    
+Fakultat fur Informatik    
+Zusammenfassung     
 Dieses Dokument enthalt Hinweise fur die organisatorische Gestaltung von Projektarbeiten,
 deniert Erwartungen an die Ergebnisse und macht somit auch die
 Kriterien fur die Bewertung transparent. Es ist eine wichtige Aufgabe des Projekt-
