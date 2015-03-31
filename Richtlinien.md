@@ -206,17 +206,22 @@ owner\ und
 "
 scrum master\ mussen entsprechend der individuellen Randbedingungen
 besetzt werden.
-3 Wochentliche Besprechungen
-Ziele:
+
+3 Wochentliche Besprechungen   
+
+Ziele:    
  Berichte uber den individuellen Fortschritt.
  Klarung oener Fragen.
  Identikation von Problemen.
-Agenda:
+
+Agenda:   
 Die Agenda steht spatestens zwei Werktage vor der Besprechung im Wiki.
-Protokoll:
+
+Protokoll:    
 Das Protokoll steht spatestens zwei Werktage nach der Besprechung im Wiki und
 dokumentiert insbesondere Entscheidungen des Teams und oene Punkte.
-Moderation:
+
+Moderation:    
 Die Moderatorin oder der Moderator kummert sich um die Einhaltung allgemeiner
 und Projektspezischer Regeln bezuglich der
 "
@@ -236,15 +241,18 @@ beantwortet in einem kurzen Bericht folgende Fragen [1]:
  Was habe ich in der letzten Woche erreicht?
  Was habe ich fur die nachste Woche vor?
  Wo lagen/liegen die Hindernisse?
-4 Zu erstellende Artefakte
-4.1 Gemeinsam zu erstellende Artefakte
-Software-Dokumentation:
+
+4 Zu erstellende Artefakte   
+4.1 Gemeinsam zu erstellende Artefakte   
+
+Software-Dokumentation:   
 Dieses Dokument stellt einerseits den Aufbau und die Funktionsweise der entwickelten
 Software dar und beschreibt andererseits die System-Voraussetzungen, die Installation
 und Bedienung der Software. Zusatzlich ist eine automatisch aus den kommentierten
 Programm-Quellen (z.B. mit doxygen oder epydoc) generierte Dokumentation
 in elektronischer Form enthalten.
-Projekt-Dokumentation:
+
+Projekt-Dokumentation:     
 Dieser Abschnitt wurde fast unverandert von Prof. Dr.-Ing. T. Scholer [1] ubernommen.
 Ziel der projektarbeitspezischen Dokumentation ist es, einen kurzen und knappen
 Einblick in den Projektablauf aus Sicht des Teams zu geben und den Projektfortschritt
