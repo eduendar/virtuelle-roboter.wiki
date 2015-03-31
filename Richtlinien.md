@@ -271,6 +271,7 @@ deniert und vergeben, welche Aufgaben wurden von wem erledigt
 1Siehe auch anschlieende ausfuhrliche Beschreibung
 Richtlinien fur Projektarbeiten, 2015, P. Rosch, G. Stark 7
 Risiko Wahrscheinlichkeita Auswirkungb Gesamtc Prioritatd
+
 Zeitplanung | 6 | 9 | 54 | hoch
 Robustheit  |4  |5  |20  |mittel
 Datenverlust | 1 | 8 | 8  |niedrig
