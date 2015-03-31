@@ -16,18 +16,18 @@ Dieses Richtlinie verwendet Teile des von Prof. Dr.-Ing. T. Scholer erstellten 
 fur Projektarbeiten [1].    
 
 Inhaltsverzeichnis   
-* 1 Projektarbeit 2   
-* 2 Aufgaben und Rollen im Projekt 3   
-* 2.1 Inhaltliche Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
-* 2.2 Zusatzliche Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
-* 3 Wochentliche Besprechungen 5   
-* 4 Zu erstellende Artefakte 6   
-* 4.1 Gemeinsam zu erstellende Artefakte . . . . . . . . . . . . . . . . . . . . . . 6   
-* 4.2 Personliche Dokumentation . . . . . . . . . . . . . . . . . . . . . . . . . . 8   
-* 5 Quellenangaben 10   
-* 6 Prasentation der Ergebnisse 10   
-* 7 Danksagung 10  
-* Literatur 10   
+* 1 Projektarbeit                                                                           2   
+* 2 Aufgaben und Rollen im Projekt                                                          3   
+* 2.1 Inhaltliche Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
+.* 2.2 Zusatzliche Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3   
+* 3 Wochentliche Besprechungen                                                            5   
+* 4 Zu erstellende Artefakte                                                                6   
+* 4.1 Gemeinsam zu erstellende Artefakte . . . . . . . . . . . . . . . . . . . . . . . . .  6   
+* 4.2 Personliche Dokumentation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .8   
+* 5 Quellenangaben                                                                          10   
+* 6 Prasentation der Ergebnisse                                                           10   
+* 7 Danksagung                                                                             10  
+* Literatur                                                                                10   
  
 
 1 Projektarbeit   
