@@ -1,6 +1,6 @@
 1.Woche   
 | Risiko          | Wahrscheinlichkeit | Auswirkung | Gesamt | Priorität |      
-| --------------- | ------------------ | ---------- | ------ | --------- |         
+| --------------- | :------------------:| ---------- | ------ | --------- |         
 | Themaverfehlung | 2                  | 10         | 20     | hoch      |         
 
 <tabel>
