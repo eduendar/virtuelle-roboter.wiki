@@ -24,3 +24,20 @@ Der Projektstand wurde bis dahin dargelegt. Der Termin zur Review wurde geänder
 **30.3.2015 13:10 – 16:30  im M2.01**    
 **Zweiter Labortermin**   
 Es wurde das Formular zur Bestellung der „Ocolus Rift“ ausgefüllt, unterschrieben und abgegeben. Zur gleichen Zeit arbeiteten wir an der VRPN Schnittstelle um die Koordinaten des Tracking System zu erhalten und weiter zu verarbeiten. Dies gelang uns erfolgreich und wir könnten zum Ende hin die Koordinaten über den Ausgabekanal auf der Konsole Anzeigen lassen. Parallel dazu wurden Coding arbeiten am UDP-Client unternommen, um eine einfache Abfrage der Position des Roboter in der SunSim Simulation als Antwort zu bekommen.
+
+
+**1.4.2015 13:10 – 16:30  im M2.01**   
+**Dritter Labortermin**   
+Restliche Feinarbeiten zum Fertigstellen der einzelnen Schnittstellen und Versuche diese miteinander zu verknüpfen zu einem Gesamtsystem. Leider blieb der Erfolg aus, da keine Verbindung hergestellt werden könnte. Lokal über einen Rechner geling es aber, daraufhin die Vermutung, dass die Firewall uns Probleme bringt. Recherche und Analyse des Problems im Team, danach erste Kontaktaufnahme mit den zuständigen Personen. Nebenbei lief eine Diskussion über die Berechnung der Koordinaten zum Erkennen von Gesten.
+
+
+
+### 4. Woche
+
+**8.4.2015 13:00 – 16:00  im M2.01**	  
+**Vierter Labortermin**   
+Kontaktaufnahme mit Dr. Rösch, um das Firewall Problem zu beheben. Freigabe der benötigten Ports und Deaktivierung der Regel, die die SunSim Simulation blockierte. Endlich erfolgreiche Versuche, da es uns gelang die Koordinaten des Tracking System abzufangen, über VRPN weiter an den UPD-Client zu schicken. Diese anschließend über den UDP-Server weiter an die SunSim Simulation zu verschicken. Fertigstellung und Einbau der Gesten Erkennung in unser System, mit Definition von 2 Bewegungen um den Roboter zu steuern. Erreichung eines wichtigen Meilensteines!
+
+**9.4.2015 9:30 – 11:30  im M2.01**		
+**Dritte Projektarbeit Review  mit den Professoren Stark & Dr. Rösch**   
+Zu Beginn Besprechung und eine grobe Einteilung der Einzelarbeiten. Ferner eine Demonstration des aktuellen Projektstandes, mit Erklärung der einzelnen Schnittstellen. Um diesen Meilenstein vollständig abzuschließen sollte bis zum nächsten Termin alles Dokumentiert werden. Danach Verfolgung von weiteren Features und möglichen Aufgaben. Zum Beispiel Erweiterung des Systems mit Kinect und Faast um Gesten zu definieren, Einbau des Roboters in Vizzard mit der com Schnittstelle in Python. Verwendung der Occulus Rift mit den Vor- und Nachteilen und mögliche Probleme die anfallen können.
