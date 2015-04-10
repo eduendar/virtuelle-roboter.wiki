@@ -23,9 +23,9 @@
 | Zeitplanung     | 1               | 2          | 2      | Niedrig   |
 |Firewall	  | 10	               | 7	    | 70     |Sehr Hoch  |
 
-## **4.Woche**
+## **4.Woche**  
 
-|Risiko	| Wahrscheinlichkeit	| Auswirkung	| Gesamt	| Priorität |
+| Risiko	| Wahrscheinlichkeit	| Auswirkung	| Gesamt	| Priorität |
 | Zeitplanung	| 1	 | 3	 | 3	 | Niedrig |
 | Firewall	| 10	| 8	| 80	| Sehr Hoch |
 | Thema Abschweifung	| 3	| 7	| 21	| Mittel |
