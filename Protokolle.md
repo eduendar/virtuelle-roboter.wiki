@@ -41,3 +41,24 @@ Kontaktaufnahme mit Dr. Rösch, um das Firewall Problem zu beheben. Freigabe der
 **9.4.2015 9:30 – 11:30  im M2.01**		
 **Dritte Projektarbeit Review  mit den Professoren Stark & Dr. Rösch**   
 Zu Beginn Besprechung und eine grobe Einteilung der Einzelarbeiten. Ferner eine Demonstration des aktuellen Projektstandes, mit Erklärung der einzelnen Schnittstellen. Um diesen Meilenstein vollständig abzuschließen sollte bis zum nächsten Termin alles Dokumentiert werden. Danach Verfolgung von weiteren Features und möglichen Aufgaben. Zum Beispiel Erweiterung des Systems mit Kinect und Faast um Gesten zu definieren, Einbau des Roboters in Vizzard mit der com Schnittstelle in Python. Verwendung der Occulus Rift mit den Vor- und Nachteilen und mögliche Probleme die anfallen können.
+
+
+
+### 5. Woche  
+
+**15.4.2015 13:00 – 16:00  im M2.01**    	
+**Fünfter Labortermin**   
+Installation der benötigten Software Komponenten für die Occulus Rift und Inbetriebnahme mit ein paar Testprogrammen, um die Arbeitsweise zu betrachten und um eine mögliche Verwendung für unser Projekt zu entdecken. Unsere Euphorie wurde aber im Voraus gebremst durch den massiven Aufwand, der an der SunSim Simulation zu erarbeiten wäre. Der nächste Punkt war die Anbindung der Kinect in unser System. Definition von Gesten, die dem Gerät erlernt wurden und das bei Erkennung einen Buchstaben zurückliefert. 
+
+
+**16.4.2015 9:30 – 10:30  im M2.01**    		
+**Vierte Projektarbeit Review  mit den Professoren Stark & Dr. Rösch**    
+Aktueller Stand der Dinge wurde aufgezeigt, insbesondere der Fortschritt für die Einbindung der Kinect. Danach Besprechung über weitere Features und „Nice-to-have“, deren Einschätzung in Bezug auf den Aufwand und Umsetzbarkeit. Dabei stach heraus, den Roboter in Vizzard zu laden über die stl Dateien, um die Occulus Rift in Aktion für unser Projekt zu bringen. Zeitplan und „Proof of Conzept“ sei für die Projektarbeit zu erarbeiten.
+
+
+
+### 6. Woche
+
+**23.4.2015 9:30 – 11:30  im M2.01**			
+Fünfte Projektarbeit Review  mit den Professoren Stark & Dr. Rösch 
+Demonstration der Kinect für unser Projekt, mit Steuerung des Roboters über Handbewegungen in alle Richtungen. Danach wurde eine rege Diskussion geführt über weitere Features, z.B. Position und Richtung des Betrachters in der Roboterzelle ändern und Zugriff der Python Grafik über die com Schnittstelle. Aufgaben die anstehen für nächste Woche wurde besprochen, dazu eine 15 Minütige Präsentation der Dokumentation mit dem Stand der Dinge und Steuer- & Datenfluss. Zum Ende hin wurde uns noch ein Bespiel gezeigt, wie man die stl –Dateien des Roboters in Vizzard laden kann.
